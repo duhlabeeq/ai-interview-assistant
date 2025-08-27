@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv
+pytorch-env/
+*.env
+*.log
+temp/
+.DS_Store
+node_modules/
+.cache/
